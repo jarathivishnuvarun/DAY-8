@@ -20,10 +20,10 @@ public class AdvancedCanteenSystem {
 		
 		int choice;
 		do {
-		System.out.println("====Welcome to Canteen=====");
-		System.out.println("==========view menu========");
-		System.out.println("==========Order Items======");
-		System.out.println("======Checkout & Exit======");
+		System.out.println("=============Welcome to Canteen=========");
+		System.out.println("==========View menu & OrderItems========");
+		System.out.println("================View Bill===============");
+		System.out.println("=============Checkout & Exit============");
 		
 		System.out.println("Enter your choice:");
 		choice = sc.nextInt();
